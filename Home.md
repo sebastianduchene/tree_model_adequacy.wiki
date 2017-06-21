@@ -1,6 +1,4 @@
-Welcome to the tree_model_adequacy wiki!
-
-# installation
+# Installing TMA
 Tree Model Adequacy (TMA) is [BEAST2](http://beast2.org) package.
 If you have not already done so, you can get BEAST 2 from [here](http://beast2.org).
 
