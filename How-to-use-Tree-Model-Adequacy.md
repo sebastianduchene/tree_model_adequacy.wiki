@@ -14,7 +14,7 @@ The TMA package is used to assess the adequacy of tree branching models. Model a
 Bayesian model adequacy consists of analysing the data under the model in question to estimate the posterior. The posterior is then used to simulate data sets, which represent hypothetical future observations under the model, and which are known as *posterior predictive simulations*. The model is considered adequate if the posterior predictive simulations are similar to the empirical data according to some test statistic. The choice of test statistic can be driven by some expectation about the model. For example, the exponential-growth coalescent model typically generates trees with long external branches (for population sizes that are increasing exponentially), such that the ratio of external to internal branch lengths is a useful test statistic. Similarly, the Birth-Death model with sampling explicitly models the sampling process through time, so we could also use the sampling times (i.e. ages of the tips) as a test statistic. The values of the test statistic from the posterior predictive simulations represent the expectation of values under the model, which is known as the *posterior predictive distribution*. The posterior predictive model adequacy framework is outlined in **Fig. 1**.
 
 ![im](https://github.com/sebastianduchene/tree_model_adequacy/raw/master/tutorial/Fig1.pdf)
-Format ![Alt Text](url)
+Format: ![Alt Text](url)
 **Fig. 1** Posterior predictive model adequacy.
 
 ## Obtaining the data
