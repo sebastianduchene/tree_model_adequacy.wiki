@@ -23,7 +23,7 @@ We will use a tree that was estimated for Ebola samples collected in West Africa
 
 Open the tree in FigTree by double-clicking on it. Otherwise, open FigTree and go to **File**, **Open**, and find the tree. The display should look like **Fig 2**.
 
-[INSERT FIGURE HERE]
+![Fig 2](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/Fig2.png)
 **Fig. 2** Ebola tree for West African samples collected in 2014. The branch lengths and scale bar are in units of years.
 
 We will also need some MASTER templates, which can be downloaded [here](PATH TO MASTER TEMPLATES).
@@ -32,12 +32,12 @@ We will also need some MASTER templates, which can be downloaded [here](PATH TO 
 
 1. We will use BEAUTI to set up the tree model adequacy analysis. Open BEAUTI, and click **File**, **Template** and select **TreeModelAdequacy** (see **FIg. 3**). If you do not see this menu, please check that the TMA package and its dependencies are correctly [installed](https://github.com/sebastianduchene/tree_model_adequacy/wiki).
 
-[INSERT FIGURE]
+![Fig 3](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/Fig3.png)
 **Fig. 3** Selecting the **TreeModelAdequacy** template in BEAUTI.
 
 2. After the **TreeModelAdequacy** template is loaded, you should see three tabs at the top of the BEAUTI window; **Partitions**, **Priors**, and **MCMC**. Click on **File** and **Import Fixed Tree**. Find the Ebola virus tree downloaded above. and click **Open**. You should see that the tree is loaded as shown in **Fig. 4**.
 
-[INSERT FIGURE]
+![Fig 4](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/fig4.png)
  **Fig. 4** Ebola virus tree loaded in BEAUTI.
 
  3. Now we need to set up the model to assess. We will set up the constant size coalescent first. To do this, click on the **Priors** tab and ensure that the **Coalescent Constant Population** is chosen. This model assumes that the virus population has been constant over time, and its only parameter is the effective population size (referred to as popSize in BEAST). In the context of an infectious disease, the effective population size is the number of infected hosts ($\phi$) divided by the coalescent rate ($\lambda$) times 2:
