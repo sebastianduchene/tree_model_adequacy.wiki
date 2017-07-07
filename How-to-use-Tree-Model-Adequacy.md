@@ -56,8 +56,7 @@ The default prior and initial value are fine for this analysis.
 
 5. There are several options that we need to set to conduct the analysis:
 
-![Fig 6](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/fig6.png)
-**Fig. 6** TMA MCMC set up in BEAUTI.
+
 
   >- **Nr Of Trees** This is the number of posterior predictive simulations, which are trees simulated under the constant size coalescent. The effective population size parameter used to generate the trees will be sampled from the posterior PopSize parameter from the Ebola virus tree (i.e. the empirical tree). Set this option to 100.
 
@@ -71,8 +70,8 @@ The default prior and initial value are fine for this analysis.
 
   >- **Edit statistics** In this option we can select from a large range of tree statistics. Select a test statistic and use the green arrow to drag it from the left to the right column. Test statistics in the right column will be computed in the analysis. For this example, select *Tree Height*, *Time of maximum lineages*, *Slope ratio for LTT plot*, *Colless tree-imbalance*, and *External/Internal ratio* (**Fig. 7**). Click OK.
 
-[INSERT FIGURE 6 HERE]
-  **Fig. 6** Selecting tree statistics in BEAUTI.
+![Fig 6](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/fig6.png)
+**Fig. 6** Selecting tree statistics in BEAUTI.
 
   >- **Out** This is the name of the output file where we will store the posterior predictive distributions of the tests statistics defined above. Click browse and select a location (such as your Desktop), and call the file **out_cc.log**.
 
@@ -82,7 +81,7 @@ The default prior and initial value are fine for this analysis.
 
 6. We are now ready to run BEAST. Open BEAST by double clicking the icon. You should see a window like that in **Fig. 7**. Click **Choose File...** and select the **ebola_CC.xml** file. The rest of the options are fine for now. Click **Run**.
 
-[INSERT FIGURE 7 HERE]
+![Fig 7](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/fig7.png)
 **Fig. 7** 
 
 7. BEAST will now start running. It will conduct the following steps:
@@ -124,13 +123,13 @@ However, because *ePopSize* and *growthRate* are compound parameters, it is nece
 10. Click on the **Priors** tab and select the **Coalescent Exponential Population**. The display in BEAUTI should look like **Fig. 8**.
 
 
-[INSERT FIGURE 8 HERE]
+![Fig 8](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/fig8.png)
 **Fig. 8** Display of coalescent exponential in BEAUTI.
 
 11. The Ebola virus tree has branch lengths in units of years. This means that the growth rate can be very large. Leave the default prior for the *ePopSize* parameter. For the *growthRate* the default prior is inappropriate. Set a Uniform distribution and an initial value of 100. To do this click on the dropdown menu highlighted in **Fig. 9**, and click the *initial* button. Set the Value to 100 (**Fig. 10**) and click OK.
 
 
-[INSERT FIGURE 9 HERE]
+![Fig 9](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/fig9.png)
 **Fig. 9** Setting the starting value for the *growthRate*.
 
 12. Click on the **MCMC** tab and follow the following settings:
@@ -173,16 +172,16 @@ Rscript plot_pps.R out_ce.log out_ce.pdf
 ```
 Open the pdf files. The blue histograms correspond to the posterior predictive distribution for the five test statistics calculated here (i.e. those calculated using the trees simulated under each of the models). The red lines correspond to the test statistic for the empirical tree. The *P* values for each test statistic are also shown. The bottom right plot was obtained by combining all the test statistics into two components, similar to a principal component analysis (called singular value decomposition). The blue dots represent posterior predictive simulations, and the red dot is the empirical data (**Fig. 10** and **Fig. 11**).
 
-[insert fig10]
+![Fig 10](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/fig10.png)
 **Fig. 10**
 
-[insert fig11]
+![Fig 11](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/fig11.png)
 **Fig. 11**
 
 
 As we can see, the test statistics for the empirical data tend to fall closer to the centre of the posterior predictive distributions under the exponential growth coalescent than under the constant size coalescent. This is consistent with the trees generated under each model. **Fig. 13** shows the empirical Ebola virus tree and one posterior predictive simulation for both models. These are not sufficient posterior predictive simulations to make a meaningful comparison, but there are several key differences that can be spotted by eye. First, the root height of the constant size coalescent is almost two fold larger than empirical tree and for the exponential growth coalescent. Second, the constant size coalescent tree has internal branches that are much longer than external branches, compared to the other two trees. These two features are captured by the *Tree Height* and *External/Internal ratio* test statistics.
 
-[insert fig 12 here]
+![Fig 12](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/fig12.png)
 **Fig. 12** Trees generated under the constant size coalescent, the exponential growth coalescent, and the empirical Ebola virus tree. The numbers at the root of each tree correspond to the tree height.
 
 The TMA package has a range of phylodynamic models available, including the Birth-Death with sampling through time, and the Birth-Death SIR. These models can be used similarly to those used in this tutorial. Other phylodynamic models in BEAST will also be implemented in TMA.
