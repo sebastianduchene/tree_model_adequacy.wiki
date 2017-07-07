@@ -40,11 +40,11 @@ We will also need some MASTER templates, which can be downloaded [here](https://
 ![Fig 4](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/fig4.png)
  **Fig. 4** Ebola virus tree loaded in BEAUTI.
 
- 3. Now we need to set up the model to assess. We will set up the constant size coalescent first. To do this, click on the **Priors** tab and ensure that the **Coalescent Constant Population** is chosen. This model assumes that the virus population has been constant over time, and its only parameter is the effective population size (referred to as popSize in BEAST). In the context of an infectious disease, the effective population size is the number of infected hosts ($\phi$) divided by the coalescent rate ($\lambda$) times 2:
+ 3. Now we need to set up the model to assess. We will set up the constant size coalescent first. To do this, click on the **Priors** tab and ensure that the **Coalescent Constant Population** is chosen. This model assumes that the virus population has been constant over time, and its only parameter is the effective population size (referred to as popSize in BEAST). In the context of an infectious disease, the effective population size is the number of infected hosts (greek letter phi) divided by the coalescent rate (greek letter lambda) times 2:
 
-\[
- popSize = \frac{\phi}{2\lambda}
-\]
+```
+ popSize = effective population size / 2 * coalescent rate
+```
 
 The default prior and initial value are fine for this analysis.
 
@@ -103,19 +103,19 @@ The default prior and initial value are fine for this analysis.
 
 Some aspects of the Ebola virus tree are implausible under the constant size coalescent. This is unsurprising because pathogen populations should increase over an infectious outbreak, such that a constant size model is inappropriate. In contrast, the exponential growth coalescent assumes that the pathogen population is increasing exponentially. This model has two parameters, the effective population size at present and the growth rate, known as *ePopSize* and *growthRate* in BEAST. For infectious diseases, these parameters correspond to:
 
-\[
-ePopSize = \frac{\phi}{2\lambda}
-\]
+```
+ePopSize = effective population size at present / 2 * coalescent rate
+```
+```
+growthRate = coalescent rate - become uninfectious rate
+```
+, where the rate of becoming uninfectious is due to death or recovery. This parameterisation is useful in an epidemilogical context because one can estimate the basic reproductive number, which is the mean number of secondary cases per infected individual assuming a fully susceptible population:
 
-\[
-growthRate = \lambda - \delta
-\]
+```
+Basic reproductive number = coalescent rate / become uninfectious rate
+```
 
-where $\phi$ is the number of infected individuals at present, $\lambda$ is the coalescent rate, and $\delta$ is the rate of becoming uninfectious (due to death or recovery). This parameterisation is useful in an epidemilogical context because one can estimate the basic reproductive number, which is the mean number of secondary cases per infected individual assuming a fully susceptible population:
-
-\[
-R_0=\frac{\lambda}{\delta}
-\]
+Note that the coalescent rate is analogous to the birth rate in Birth-Death models.
 
 However, because *ePopSize* and *growthRate* are compound parameters, it is necessary to know the number of infected individuals at present to infer $R_0$. We will assess the adequacy of this model in BEAST using the same test statistics from the previous section.
 
