@@ -14,7 +14,7 @@ Bayesian model adequacy consists of analysing the data under the model in questi
 
 
 ![pps scheme](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/Fig1.png)
-**Fig. 1** Posterior predictive model adequacy.
+**Fig. 1** Posterior predictive model adequacy using the TMA package. The empirical tree is analysed in BEAST using a given model, M1, to estimate the posterior distribution of the model's parameters (denoted with the greek letter eta). The posterior distribution of the parameters given the model and empirical tree are used to simulate trees, known as posterior predictive simulations, using MASTER (Vaughan and Drummond). TreeStat (part of the BEAST software) is then used to estimate a summary statistic, *Ta*, for the empirical tree and the posterior predictive simulations. The *P* value corresponds to the number of times that *Ta* for the empirical data is larger than that for the posterior predictive simulations.
 
 ## Obtaining the data
 
@@ -190,3 +190,7 @@ As we can see, the test statistics for the empirical data tend to fall closer to
 **Fig. 12** Trees generated under the constant size coalescent, the exponential growth coalescent, and the empirical Ebola virus tree. The numbers at the root of each tree correspond to the tree height.
 
 The TMA package has a range of phylodynamic models available, including the Birth-Death with sampling through time, and the Birth-Death SIR. These models can be used similarly to those used in this tutorial. Other phylodynamic models in BEAST will also be implemented in TMA.
+
+## References
+
+T. G. Vaughan and A. J. Drummond, "A Stochastic Simulator of Birth–Death Master Equations with Application to Phylodynamics", Mol. Biol. Evol. 30(6):1480, 2013. 
