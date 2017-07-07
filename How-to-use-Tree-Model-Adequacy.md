@@ -82,6 +82,7 @@ The default prior and initial value are fine for this analysis.
 6. We are now ready to run BEAST. Open BEAST by double clicking the icon. You should see a window like that in **Fig. 7**. Click **Choose File...** and select the **ebola_CC.xml** file. The rest of the options are fine for now. Click **Run**.
 
 ![Fig 7](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/fig7.png)
+
 **Fig. 7** 
 
 7. BEAST will now start running. It will conduct the following steps:
