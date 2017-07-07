@@ -177,11 +177,11 @@ Open the pdf files. The blue histograms correspond to the posterior predictive d
 
 ![Fig 10](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/fig10.png)
 
-**Fig. 10**
+**Fig. 10** Posterior predictive distributions for the four test statistics under the constant size coalescent (blue histograms) and values for empirical test statistics (red lines). The lower right panel shows singular value decomposition of the four test statistics, where blue points correspond to posterior predictive simulations and the red point is the Ebola virus tree.
 
 ![Fig 11](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/fig11.png)
 
-**Fig. 11**
+**Fig. 11** Posterior predictive distributions for the four test statistics under the exponential growth coalescent.
 
 
 As we can see, the test statistics for the empirical data tend to fall closer to the centre of the posterior predictive distributions under the exponential growth coalescent than under the constant size coalescent. This is consistent with the trees generated under each model. **Fig. 13** shows the empirical Ebola virus tree and one posterior predictive simulation for both models. These are not sufficient posterior predictive simulations to make a meaningful comparison, but there are several key differences that can be spotted by eye. First, the root height of the constant size coalescent is almost two fold larger than empirical tree and for the exponential growth coalescent. Second, the constant size coalescent tree has internal branches that are much longer than external branches, compared to the other two trees. These two features are captured by the *Tree Height* and *External/Internal ratio* test statistics.
