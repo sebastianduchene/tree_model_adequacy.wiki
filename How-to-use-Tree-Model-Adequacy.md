@@ -19,7 +19,7 @@ Bayesian model adequacy consists of analysing the data under the model in questi
 
 ## Obtaining the data
 
-We will use a tree that was estimated for Ebola samples collected in West Africa at the early stages of the 2013-2015 outbreak. Please download the tree [here](https://raw.githubusercontent.com/sebastianduchene/tree_model_adequacy/master/tutorial/ebola_2014.tree).
+We will use a tree that was estimated for Ebola samples collected in West Africa at the early stages of the 2013-2015 outbreak. Please download the tree [here](https://raw.githubusercontent.com/sebastianduchene/tree_model_adequacy/master/tutorial/ebola_2014.tree) (right click and Save File).
 
 Open the tree in FigTree by double-clicking on it. Otherwise, open FigTree and go to **File**, **Open**, and find the tree. The display should look like **Fig 2**.
 
