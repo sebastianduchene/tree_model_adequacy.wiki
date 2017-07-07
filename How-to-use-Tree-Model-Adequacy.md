@@ -19,18 +19,18 @@ Bayesian model adequacy consists of analysing the data under the model in questi
 
 ## Obtaining the data
 
-We will use a tree that was estimated for Ebola samples collected in West Africa at the early stages of the 2013-2015 outbreak. Please download the tree [here]().
+We will use a tree that was estimated for Ebola samples collected in West Africa at the early stages of the 2013-2015 outbreak. Please download the tree [here](https://raw.githubusercontent.com/sebastianduchene/tree_model_adequacy/master/tutorial/ebola_2014.tree).
 
 Open the tree in FigTree by double-clicking on it. Otherwise, open FigTree and go to **File**, **Open**, and find the tree. The display should look like **Fig 2**.
 
 ![Fig 2](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/Fig2.png)
 **Fig. 2** Ebola tree for West African samples collected in 2014. The branch lengths and scale bar are in units of years.
 
-We will also need some MASTER templates, which can be downloaded [here](PATH TO MASTER TEMPLATES).
+We will also need some MASTER templates, which can be downloaded [here](https://github.com/sebastianduchene/tree_model_adequacy/tree/master/master).
 
 ## Assessing adequacy of the constant size coalescent in Ebola virus
 
-1. We will use BEAUTI to set up the tree model adequacy analysis. Open BEAUTI, and click **File**, **Template** and select **TreeModelAdequacy** (see **FIg. 3**). If you do not see this menu, please check that the TMA package and its dependencies are correctly [installed](https://github.com/sebastianduchene/tree_model_adequacy/wiki).
+1. We will use BEAUTI to set up the tree model adequacy analysis. Open BEAUTI, and click **File**, **Template** and select **TreeModelAdequacy** (see **Fig. 3**). If you do not see this menu, please check that the TMA package and its dependencies are correctly [installed](https://github.com/sebastianduchene/tree_model_adequacy/wiki).
 
 ![Fig 3](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/Fig3.png)
 **Fig. 3** Selecting the **TreeModelAdequacy** template in BEAUTI.
