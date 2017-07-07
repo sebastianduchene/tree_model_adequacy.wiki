@@ -51,12 +51,12 @@ The default prior and initial value are fine for this analysis.
 4. Select the **MCMC** tab. You should see the display on **Fig. 5**.
 
 
-[INSERT FIGURE 5 HERE]
+![Fig5](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/fig5.png)
 **Fig. 5** MCMC display in BEAUTI.
 
 5. There are several options that we need to set to conduct the analysis:
 
-
+![Fig 6](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/fig6.png)
 **Fig. 6** TMA MCMC set up in BEAUTI.
 
   >- **Nr Of Trees** This is the number of posterior predictive simulations, which are trees simulated under the constant size coalescent. The effective population size parameter used to generate the trees will be sampled from the posterior PopSize parameter from the Ebola virus tree (i.e. the empirical tree). Set this option to 100.
