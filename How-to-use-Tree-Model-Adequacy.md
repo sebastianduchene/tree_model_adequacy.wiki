@@ -115,9 +115,9 @@ ePopSize = *&phi;* / 2 * *&lambda;*
 
 growthRate = *&lambda;* - *&delta;*
 
-, where the *&delta;* is the rate of becoming uninfectious, which occurs due to death or recovery. This parameterisation if the exponential coalescent is useful in an epidemilogical context because one can estimate the basic reproductive number, *R<sub>0</>*, which is the mean number of secondary cases per infected individual assuming a fully susceptible population:
+, where the *&delta;* is the rate of becoming uninfectious, which occurs due to death or recovery. This parameterisation if the exponential coalescent is useful in an epidemilogical context because one can estimate the basic reproductive number, *R<sub>0</sub>*, which is the mean number of secondary cases per infected individual assuming a fully susceptible population:
 
-*R<sub>0</>* = *&lambda;* / *&delta;*
+*R<sub>0</sub>* = *&lambda;* / *&delta;*
 
 Note that the coalescent rate is analogous to the birth rate in Birth-Death models.
 
