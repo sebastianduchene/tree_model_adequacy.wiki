@@ -121,7 +121,7 @@ growthRate = *&lambda;* - *&delta;*
 
 Note that the coalescent rate is analogous to the birth rate in Birth-Death models.
 
-However, because *ePopSize* and *growthRate* are compound parameters, it is necessary to know the number of infected individuals at present to infer $R_0$. We will assess the adequacy of this model in BEAST using the same test statistics from the previous section.
+However, because *ePopSize* and *growthRate* are compound parameters, it is necessary to know the number of infected individuals at present to infer *R<sub>0</sub>*. We will assess the adequacy of this model in BEAST using the same test statistics from the previous section.
 
 9. Follow steps **1.** and **2.** to load the TMA template and Ebola virus tree in BEAUTI.
 
