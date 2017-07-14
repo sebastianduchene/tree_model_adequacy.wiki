@@ -39,9 +39,9 @@ We will also need some MASTER templates, which can be downloaded [here](https://
 ![Fig 4](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/fig4.png)
  **Fig. 4** Ebola virus tree loaded in BEAUTI.
 
- 3. Now we need to set up the model to assess. We will set up the constant size coalescent first. To do this, click on the **Priors** tab and ensure that the **Coalescent Constant Population** is chosen. This model assumes that the virus population has been constant over time, and its only parameter is the effective population size (referred to as popSize in BEAST). In the context of an infectious disease, the effective population size is the number of infected hosts (&phi;) divided by the coalescent rate (&lambda;) times 2:
+ 3. Now we need to set up the model to assess. We will set up the constant size coalescent first. To do this, click on the **Priors** tab and ensure that the **Coalescent Constant Population** is chosen. This model assumes that the virus population has been constant over time, and its only parameter is the effective population size (referred to as popSize in BEAST). In the context of an infectious disease, the effective population size is the number of infected hosts (*&phi;*) divided by the coalescent rate (*&lambda;*) times 2:
 
- - popSize = &phi; / 2 * &lambda;
+ - popSize = *&phi*; / 2 * *&lambda;*
 
 
 The default prior and initial value are fine for this analysis.
