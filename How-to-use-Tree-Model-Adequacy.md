@@ -68,15 +68,15 @@ The default prior and initial value are fine for this analysis.
 
   >- **Edit statistics** In this option we can select from a large range of tree statistics. Select a test statistic and use the green arrow to drag it from the left to the right column. Test statistics in the right column will be computed in the analysis. For this example, select *Tree Height*, *Time of maximum lineages*, *Slope ratio for LTT plot*, *Colless tree-imbalance*, and *External/Internal ratio* (**Fig. 7**). Click OK. These test statistics measure the following aspects of phylogenetic trees:
 
->- *Tree Height* - The distance from the root of the tree to the youngest tip.
+* *Tree Height* - The distance from the root of the tree to the youngest tip.
 
->- *Time of maximum lineages* - The time when the maximum number of lineages is reached. This is also the time of the peak of a lineages through time plot.
+* *Time of maximum lineages* - The time when the maximum number of lineages is reached. This is also the time of the peak of a lineages through time plot.
 
->- *Slope ratio for LTT plot* - To compute this statistic we consider a lineages through time plot. We then draw two lines, from the origin of the tree to the maximum number of lineages and from the maximum number of lineages to the end of the tree. This test statistic is the ratio of the slopes of these two lines.
+* *Slope ratio for LTT plot* - To compute this statistic we consider a lineages through time plot. We then draw two lines, from the origin of the tree to the maximum number of lineages and from the maximum number of lineages to the end of the tree. This test statistic is the ratio of the slopes of these two lines.
 
->-  *Colless tree-imbalance* - This is a measure of phylogenetic tree imbalance. For example, comb-like trees are extremely imbalanced.
+*  *Colless tree-imbalance* - This is a measure of phylogenetic tree imbalance. For example, comb-like trees are extremely imbalanced.
 
->- *External/Internal ratio* - This statistic is the sum of external branch lengths divided by the sum of internal branch lengths. 
+* *External/Internal ratio* - This statistic is the sum of external branch lengths divided by the sum of internal branch lengths. 
 
 ![Fig 6](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/fig6.png)
 **Fig. 6** Selecting tree statistics in BEAUTI.
