@@ -39,9 +39,9 @@ We will also need some MASTER templates, which can be downloaded [here](https://
 ![Fig 4](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/fig4.png)
  **Fig. 4** Ebola virus tree loaded in BEAUTI.
 
- 3. Now we need to set up the model to assess. We will set up the constant size coalescent first. To do this, click on the **Priors** tab and ensure that the **Coalescent Constant Population** is chosen. This model assumes that the virus population has been constant over time, and its only parameter is the effective population size (referred to as popSize in BEAST). In the context of an infectious disease, the effective population size is the number of infected hosts (*&phi;*) divided by the coalescent rate (*&lambda;*) times 2:
+ 3. Now we need to set up the model to assess. We will set up the constant size coalescent first. To do this, click on the **Priors** tab and ensure that the **Coalescent Constant Population** is chosen. This model assumes that the virus population has been constant over time, and its only parameter is the effective population size (referred to as popSize in BEAST). In the context of an infectious disease, the effective population size is the number of infected hosts (*&Phi;*) divided by the coalescent rate (*&lambda;*) times 2:
 
- - popSize = *&phi;* / 2 * *&lambda;*
+ - popSize = *&Phi;* / 2 * *&lambda;*
 
 
 The default prior and initial value are fine for this analysis.
@@ -111,11 +111,11 @@ The default prior and initial value are fine for this analysis.
 
 Some aspects of the Ebola virus tree are implausible under the constant size coalescent. This is unsurprising because pathogen populations should increase over an infectious outbreak, such that a constant size model is inappropriate. In contrast, the exponential growth coalescent assumes that the pathogen population is increasing exponentially. This model has two parameters, the effective population size at present and the growth rate, known as *ePopSize* and *growthRate* in BEAST. For infectious diseases, these parameters correspond to:
 
-ePopSize = *&phi;* / 2 * *&lambda;*
+ePopSize = *&Phi;* / 2 * *&lambda;*
 
 growthRate = *&lambda;* - *&delta;*
 
-, where the *&delta;* is the rate of becoming uninfectious, which occurs due to death or recovery. This parameterisation if the exponential coalescent is useful in an epidemilogical context because one can estimate the basic reproductive number, *R<sub>0</sub>*, which is the mean number of secondary cases per infected individual assuming a fully susceptible population:
+, where the *&delta;* is the rate of becoming uninfectious, which occurs due to death or recovery, and *&lambda;* and *&Phi;* are the same as for the constant size coalescent. This parameterisation if the exponential coalescent is useful in an epidemilogical context because one can estimate the basic reproductive number, *R<sub>0</sub>*, which is the mean number of secondary cases per infected individual assuming a fully susceptible population:
 
 *R<sub>0</sub>* = *&lambda;* / *&delta;*
 
