@@ -222,4 +222,4 @@ Gire, S. K., Goba, A., Andersen, K. G., Sealfon, R. S., Park, D. J., Kanneh, L.,
 
 Stadler, T., Kühnert, D., Rasmussen, D. A., & du Plessis, L. (2014). Insights into the early epidemic spread of Ebola in Sierra Leone provided by viral sequence data. PLoS currents, 6.
 
-T. G. Vaughan and A. J. Drummond, (2013) A Stochastic Simulator of Birth–Death Master Equations with Application to Phylodynamics, Mol. Biol. Evol. 30(6), 1480. 
+Vaughan, T. G. and Drummond, A. J.,  (2013) A Stochastic Simulator of Birth–Death Master Equations with Application to Phylodynamics, Mol. Biol. Evol. 30(6), 1480. 
