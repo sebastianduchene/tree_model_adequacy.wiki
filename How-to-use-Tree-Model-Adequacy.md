@@ -103,7 +103,10 @@ The default prior and initial value are fine for this analysis.
 
   >- For each posterior predictive simulation, calculate *Tree Height*, *Time of maximum lineages*, *Slope ratio for LTT plot*, *Colless tree-imbalance*, and *External/Internal ratio*. These test statistics are also calculated for the empirical tree. They will be stored in **out_cc.log**, where the first row contains the tests statistics for the empirical tree, and the rest are for the posterior predictive simulations.
 
-  8. After BEAST has run, a table will appear at the end of the run. It contains the *P* values for the test statistics and quantiles. The *P* value might vary slightly because we have only obtained 100 posterior predictive simulations, but they will give us a reasonable overview of the performance of this model (in practice we might want to obtain some 1000 posterior predictive simulations). In my analysis, the *P* values are; 0.06 for *Tree Height*, 0.76 for *Time of maximum lineages*, 0.96 for *Slope ratio for LTT plot*, 0.95 for *Colless tree imbalance* and 0.99 for *External/Internal ratio*. If the model is adequate, we expect that the test statistic for the empirical data should fall somewhere in the centre of the posterior predictive distribution for a given test statistic (*P* value of around 0.5). We could also use a frequentist approach to determine that *P* should range between 0.05 and 0.95 for an adequate model according to a given test statistic. In this case, the ratio of external to internal branch lengths, the slope of the LTT plot and the Colless tree imbalance from the empirical tree are implausible under the constant size coalescent.
+  8. After BEAST has run, a table will appear at the end of the run. It contains the *P* values for the test statistics, their quantiles and values computed for the empirical data. The *P* value might vary slightly because we have only obtained 100 posterior predictive simulations, but they will give us a reasonable overview of the performance of this model (in practice we might want to obtain some 1000 posterior predictive simulations). In my analysis, the *P* values are; 0.06 for *Tree Height*, 0.76 for *Time of maximum lineages*, 0.96 for *Slope ratio for LTT plot*, 0.95 for *Colless tree imbalance* and 0.99 for *External/Internal ratio*. The test statistics for the empirical data do not depend on the posterior predictive distributions, and they are; 0.1068 for *Tree Height*, 0.008537 for *Time of maximum lineages*, 0.0867 for *Slope ratio for LTT plot*, 0.2354 for *Colless tree imbalance* and 1.1937 for *External/Internal ratio*.
+
+
+If the model is adequate, we expect that the test statistic for the empirical data should fall somewhere in the centre of the posterior predictive distribution for a given test statistic (*P* value of around 0.5). We could also use a frequentist approach to determine that *P* should range between 0.05 and 0.95 for an adequate model according to a given test statistic. In this case, the ratio of external to internal branch lengths, the slope of the LTT plot and the Colless tree imbalance from the empirical tree are implausible under the constant size coalescent.
 
   The posterior predictive distributions distributions can also be visualised in R or Excel. We will do this at the end of the next section.
 
@@ -161,11 +164,26 @@ Click on **File**, **Save as** and save the file as **ebola_CE.xml**.
 
 13. Follow step **6.** to run BEAST.
 
-14. After the analysis has run, the *P* values and test statistics will be displayed. I obtained the following values; 0.7 for *Tree Height*, 0.52 for *Time of maximum lineages*, 0.24 for *Slope ratio for LTT plot*, 0.93 for *Colless tree imbalance* and 0.88 for *External/Internal ratio*. If we used the frequentist we would consider that the aspects of the Ebola virus tree that are measured by these test statistics are plausible under the exponential growth coalescent. This is expected because these ebola samples were collected at the very early stages of the 2014 - 2016 West African outbreak. In fact, all the samples were obtained in mid-2014 such that the virus population was probably still growing exponentially.
+14. After the analysis has run, the *P* values and test statistics will be displayed. I obtained the following values; 0.7 for *Tree Height*, 0.52 for *Time of maximum lineages*, 0.24 for *Slope ratio for LTT plot*, 0.93 for *Colless tree imbalance* and 0.88 for *External/Internal ratio*. The test statistics for the empirical data are the same because they do not depend on the model chosen or on the posterior predictive distribution. If we used the frequentist we would consider that the aspects of the Ebola virus tree that are measured by these test statistics are plausible under the exponential growth coalescent. This is expected because these ebola samples were collected at the very early stages of the 2014 - 2016 West African outbreak. In fact, all the samples were obtained in mid-2014 such that the virus population was probably still growing exponentially.
+
+## Visualising the posterior predictive distribution in Tracer
+
+The main output from TMA is a log file with test statistics for the posterior predictive simulations and for the empirical data, which is used to compute the *P* values at the end of the analysis. Although this is all the information we need, it is sometimes useful to visualise the posterior predictive distributions. For the analyses above, the log files have names **out_cc.log** and **out_ce.log** for the constant size coalescent and the exponential growth coalescent models, respectively.
+
+Tracer is a program to visualise MCMC runs (see the start of the tutorial for the download link). 
+
+Open Tracer and drag and drop **out_cc.log** and **out_ce.log** to the left panel of the Tracer window.  Double-click the Burn-in cell for each log file (top left of the window) and change the default value of 10 to 1. The reason we do this is that the first step in the log files from TMA is the test statistic value for the empirical data, which we want to skip because it is not part of the posterior predictive distribution. Select the **out_cc.log** file, the Tree Height trace, and the Marginal Prob. Distribution (top tabs). The output should look like that in **Fig 10**.
+
+
+![Fig 10](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/fig10.png)
+**Fig. 10** Tracer with log files **out_cc.log** and **out_ce.log** loaded. Note that the 
+
+Select other test statistics in the **Traces** panel. Some look quite smooth, but others might have a few peaks, which indicates that we might want to obtain more posterior predictive samples. To do this, we can run the analyses again, but setting the option **Nr Of Trees** to a larger number. 
+
 
 ## Visualising the posterior predictive distribution of test statistics in R
 
-The main output from TMA is a log file with test statistics for the posterior predictive simulations and for the empirical data, which is used to compute the *P* values at the end of the analysis. Although this is all the information we need, it is sometimes useful to visualise the posterior predictive distributions. For the analyses above, the log files have names **out_cc.log** and **out_ce.log** for the constant size coalescent and the exponential growth coalescent models, respectively. We have provided an R script to do this, which can be downloaded [here](https://raw.githubusercontent.com/sebastianduchene/tree_model_adequacy/master/tutorial/plot_pps.R). Save it the same folder where **out_cc.log** and **out_ce.log**. In UNIX machines you can run this script by opening **Terminal** (in mac go to Applications, Utilities, Terminal). Type "cd" and drag and drop the folder where **out_cc.log** and **out_ce.log** are contained, and hit Enter. In my terminal it looks like this:
+Although the visualisation in Tracer is very useful, it does not currently display where the test statistics for the empirical data are located relative to the posterior predictive distribution. One solution to this is to use other software, such as R. We have provided an R script to make some more detailed plots, available [here](https://raw.githubusercontent.com/sebastianduchene/tree_model_adequacy/master/tutorial/plot_pps.R). Save it the same folder where **out_cc.log** and **out_ce.log**. In UNIX machines you can run this script by opening **Terminal** (in mac go to Applications, Utilities, Terminal). Type "cd" and drag and drop the folder where **out_cc.log** and **out_ce.log** are contained, and hit Enter. In my terminal it looks like this:
 ```
 5310-b127601:tree_model_adequacy sduchene$ cd /Users/sduchene/Dropbox/projects_WORKING/phylodynamics/GIT_Project/tree_model_adequacy/
 ```
@@ -177,22 +195,22 @@ This will produce a pdf file, called out_cc.pdf, which contains the results for 
 ```
 Rscript plot_pps.R out_ce.log out_ce.pdf
 ```
-Open the pdf files. The blue histograms correspond to the posterior predictive distribution for the five test statistics calculated here (i.e. those calculated using the trees simulated under each of the models). The red lines correspond to the test statistic for the empirical tree. The *P* values for each test statistic are also shown. The bottom right plot was obtained by combining all the test statistics into two components, similar to a principal component analysis (called singular value decomposition). The blue dots represent posterior predictive simulations, and the red dot is the empirical data (**Fig. 10** and **Fig. 11**).
-
-![Fig 10](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/fig10.png)
-
-**Fig. 10** Posterior predictive distributions for the four test statistics under the constant size coalescent (blue histograms) and values for empirical test statistics (red lines). The lower right panel shows singular value decomposition of the four test statistics, where blue points correspond to posterior predictive simulations and the red point is the Ebola virus tree.
+Open the pdf files. The blue histograms correspond to the posterior predictive distribution for the five test statistics calculated here (i.e. those calculated using the trees simulated under each of the models). The red lines correspond to the test statistic for the empirical tree. The *P* values for each test statistic are also shown. The bottom right plot was obtained by combining all the test statistics into two components, similar to a principal component analysis (called singular value decomposition). The blue dots represent posterior predictive simulations, and the red dot is the empirical data (**Fig. 11** and **Fig. 12**).
 
 ![Fig 11](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/fig11.png)
 
-**Fig. 11** Posterior predictive distributions for the four test statistics under the exponential growth coalescent.
+**Fig. 11** Posterior predictive distributions for the four test statistics under the constant size coalescent (blue histograms) and values for empirical test statistics (red lines). The lower right panel shows singular value decomposition of the four test statistics, where blue points correspond to posterior predictive simulations and the red point is the Ebola virus tree.
+
+![Fig 12](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/fig12.png)
+
+**Fig. 12** Posterior predictive distributions for the four test statistics under the exponential growth coalescent.
 
 
 As we can see, the test statistics for the empirical data tend to fall closer to the centre of the posterior predictive distributions under the exponential growth coalescent than under the constant size coalescent. This is consistent with the trees generated under each model. **Fig. 13** shows the empirical Ebola virus tree and one posterior predictive simulation for both models. These are not sufficient posterior predictive simulations to make a meaningful comparison, but there are several key differences that can be spotted by eye. First, the root height of the constant size coalescent is almost two fold larger than empirical tree and for the exponential growth coalescent. Second, the constant size coalescent tree has internal branches that are much longer than external branches, compared to the other two trees. These two features are captured by the *Tree Height* and *External/Internal ratio* test statistics.
 
-![Fig 12](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/fig12.png)
+![Fig 13](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/fig13.png)
 
-**Fig. 12** Trees generated under the constant size coalescent, the exponential growth coalescent, and the empirical Ebola virus tree. The numbers at the root of each tree correspond to the tree height.
+**Fig. 13** Trees generated under the constant size coalescent, the exponential growth coalescent, and the empirical Ebola virus tree. The numbers at the root of each tree correspond to the tree height.
 
 The TMA package has a range of phylodynamic models available, including the Birth-Death with sampling through time, and the Birth-Death SIR. These models can be used similarly to those used in this tutorial. Other phylodynamic models in BEAST will also be implemented in TMA.
 
