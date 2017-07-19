@@ -4,7 +4,7 @@
 
 ## Requirements
 
-In this tutorial we will assess the adequacy of models that describe branching process of phylogenetic trees. We will focus on the Birth-Death Skyline, Coalescent Exponential, and Constant-size coalescent. To do this, we will use the Tree Model Adequacy (TMA) package in BEAST2. To install please follow the instructions [here](https://github.com/sebastianduchene/tree_model_adequacy/wiki). We will also use [FigTree](http://beast.bio.ed.ac.uk/figtree), [Tracer](http://beast.bio.ed.ac.uk/tracer), and [R](https://www.r-project.org/) to visualise the results.
+In this tutorial we will assess the adequacy of models that describe branching process of phylogenetic trees. We will focus on the Exponential-growth, and Constant-size coalescent models. To do this, we will use the Tree Model Adequacy (TMA) package in BEAST2. To install please follow the instructions [here](https://github.com/sebastianduchene/tree_model_adequacy/wiki). We will also use [FigTree](http://beast.bio.ed.ac.uk/figtree), [Tracer](http://beast.bio.ed.ac.uk/tracer), and [R](https://www.r-project.org/) to visualise the results.
 
 ## Background
 
