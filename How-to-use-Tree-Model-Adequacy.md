@@ -172,14 +172,16 @@ The main output from TMA is a log file with test statistics for the posterior pr
 
 Tracer is a program to visualise MCMC runs (see the start of the tutorial for the download link). 
 
-Open Tracer and drag and drop **out_cc.log** and **out_ce.log** to the left panel of the Tracer window.  Double-click the Burn-in cell for each log file (top left of the window) and change the default value of 10 to 1. The reason we do this is that the first step in the log files from TMA is the test statistic value for the empirical data, which we want to skip because it is not part of the posterior predictive distribution. Select the **out_cc.log** file, the Tree Height trace, and the Marginal Prob. Distribution (top tabs). The output should look like that in **Fig 10**.
+Open Tracer and drag and drop **out_cc.log** and **out_ce.log** to the left panel of the Tracer window.  Double-click the Burn-in cell for each log file (top left of the window) and change the default value of 10 to 1. The reason we do this is that the first step in the log files from TMA is the test statistic value for the empirical data, which we want to skip because it is not part of the posterior predictive distribution. Select the **out_cc.log** file, the Tree Height trace, and the Marginal Prob. Distribution (top tabs). The output should look like that in **Fig 10.1**.
 
 
 ![Fig 10](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/fig10.png)
-**Fig. 10** Tracer with log files **out_cc.log** and **out_ce.log** loaded. Note that the 
+**Fig. 10.1** Tracer with log files **out_cc.log** and **out_ce.log** loaded.
 
-Select other test statistics in the **Traces** panel. Some look quite smooth, but others might have a few peaks, which indicates that we might want to obtain more posterior predictive samples. To do this, we can run the analyses again, but setting the option **Nr Of Trees** to a larger number. 
+Select other test statistics in the **Traces** panel. Some look quite smooth, but others might have a few peaks, which indicates that we might want to obtain more posterior predictive samples. To do this, we can run the analyses again, but setting the option **Nr Of Trees** to a larger number. An other interesting aspect to inspect about the posterior predictive distributions is that they can differ between the models. To illustrate this, select the two log files in the left-hand panel, and select the External/Internal ratio test statistic. Then, select the options *Legend: Top-right* and *Colour by: Trace File*. Note that the exponential-growth coalescent (file *out_ce.log*) tends to result in longer external branches (relative to internal branches) than the constant-size coalescent.
 
+![Fig 10.2](https://github.com/sebastianduchene/tree_model_adequacy/blob/master/tutorial/fig10.2.png)
+**Fig. 10.2** Tracer with log files **out_cc.log** and **out_ce.log** loaded, and the External/Internal ratio test statistic selected for both models. The density plot in blue corresponds to the exponential-growth coalescent, where as the constant-size coalescent is shown with the grey density. 
 
 ## Visualising the posterior predictive distribution of test statistics in R
 
