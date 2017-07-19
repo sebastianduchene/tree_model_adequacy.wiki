@@ -18,7 +18,7 @@ Bayesian model adequacy consists of analysing the data under the model in questi
 
 ## Obtaining the data
 
-We will use a tree that was estimated for Ebola samples collected in West Africa at the early stages of the 2013-2015 outbreak. Please download the tree [here](https://raw.githubusercontent.com/sebastianduchene/tree_model_adequacy/master/tutorial/ebola_2014.tree) (right click and Save File).
+We will use a tree that was estimated for Ebola samples collected in West Africa at the early stages of the 2013-2015 outbreak (Gire et al. 2014; Stadler et al. 2014). Please download the tree [here](https://raw.githubusercontent.com/sebastianduchene/tree_model_adequacy/master/tutorial/ebola_2014.tree) (right click and Save File).
 
 Open the tree in FigTree by double-clicking on it. Otherwise, open FigTree and go to **File**, **Open**, and find the tree. The display should look like **Fig 2**.
 
@@ -218,4 +218,8 @@ The TMA package has a range of phylodynamic models available, including the Birt
 
 ## References
 
-T. G. Vaughan and A. J. Drummond, "A Stochastic Simulator of Birth–Death Master Equations with Application to Phylodynamics", Mol. Biol. Evol. 30(6):1480, 2013. 
+Gire, S. K., Goba, A., Andersen, K. G., Sealfon, R. S., Park, D. J., Kanneh, L., ... & Wohl, S. (2014). Genomic surveillance elucidates Ebola virus origin and transmission during the 2014 outbreak. science, 345(6202), 1369-1372.
+
+Stadler, T., Kühnert, D., Rasmussen, D. A., & du Plessis, L. (2014). Insights into the early epidemic spread of Ebola in Sierra Leone provided by viral sequence data. PLoS currents, 6.
+
+T. G. Vaughan and A. J. Drummond, (2013) A Stochastic Simulator of Birth–Death Master Equations with Application to Phylodynamics, Mol. Biol. Evol. 30(6), 1480. 
