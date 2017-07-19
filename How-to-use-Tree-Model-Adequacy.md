@@ -64,7 +64,7 @@ The default prior and initial value are fine for this analysis.
 
   >- **Burn in Percentage** The posterior predictive simulations will be obtained taking 100 random samples from the stationary distribution of the MCMC, such that we need to discard the burn-in. For this tutorial, we will discard 10% of the chain. Set this value to 10.
 
-  >- **Master** TMA requires an xml template that it will use to generate the posterior predictive simulations. The template should match the model set up in the **Priors** tab, which is the constant size coalescent in this example. Click on **browse** and select a the file called **CC_hetero_sim.xml**.
+  >- **Master** TMA requires an xml template that it will use to generate the posterior predictive simulations. The template should match the model set up in the **Priors** tab, which is the constant size coalescent in this example. Click on **browse**, select the folder called *master* and select a file called **CC_hetero_sim.xml**.
 
   >- **Edit statistics** In this option we can select from a large range of tree statistics. Select a test statistic and use the green arrow to drag it from the left to the right column. Test statistics in the right column will be computed in the analysis. For this example, select *Tree Height*, *Time of maximum lineages*, *Slope ratio for LTT plot*, *Colless tree-imbalance*, and *External/Internal ratio* (**Fig. 7**). Click OK. These test statistics measure the following aspects of phylogenetic trees:
 
